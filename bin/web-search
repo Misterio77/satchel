@@ -1,0 +1,2 @@
+#!/usr/bin/env node
+import("../lib/web-search/cli.mjs");
